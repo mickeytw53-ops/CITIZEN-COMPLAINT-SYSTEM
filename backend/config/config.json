@@ -1,0 +1,25 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "admin",  
+    "database": "complaint_system",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "dialect": "postgres",
+    "logging": false
+  },
+  "test": {
+    "username": "postgres",
+    "password": "admin",
+    "database": "complaint_system_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "postgres",
+    "password": "admin",
+    "database": "complaint_system_prod",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+}
